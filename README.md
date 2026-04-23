@@ -1,4 +1,4 @@
 # Exámen Programación IV 
 #Nombres:
-#Johan Gamboa
-#Franz Espinoza
+Johan Gamboa;
+Franz Espinoza
